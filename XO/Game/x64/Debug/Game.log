@@ -1,0 +1,3 @@
+﻿  Source.cpp
+E:\moshrif course\session 4 & X-O game\XO\Game\Source.cpp(79,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  Game.vcxproj -> E:\moshrif course\session 4 & X-O game\XO\x64\Debug\Game.exe
